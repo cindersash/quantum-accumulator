@@ -1,4 +1,13 @@
 ---------------------------------------------------------------------------------------------------
+Version: 1.1.0
+Date: 31. 12. 2026
+  Major Features:
+    - Updated the mod for Factorio 2.1
+  Changes:
+    - The recipe now uses the new recipe categories system ("electromagnetics" and "crafting")
+      instead of the removed "electronics-or-assembling" category.
+
+---------------------------------------------------------------------------------------------------
 Version: 1.0.1
 Date: 10. 04. 2025
   Major Features:
